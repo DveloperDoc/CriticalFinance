@@ -40,3 +40,8 @@ __pycache__/
 # Entorno ML específicos
 ml/.venv/
 ml/.venv311/
+
+# Limpieza: entornos y secretos
+venv311/
+.venv*/
+.env
